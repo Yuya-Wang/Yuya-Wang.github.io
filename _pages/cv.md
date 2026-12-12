@@ -28,7 +28,7 @@ Education
 Research
 ======
 ### Job Market Paper
-**[Complex Technologies and Economic Value]({{ base_path }}/publications/Industry_Market_Capitalization_and_Technology_Complexity/)**  
+**[Complex Technologies and Economic Value]({{ base_path }}/files/Complex_Technologies_and_Economic_Value_091726.pdf)**  
 Develops a Network Diversity Score to measure industry-level technological complexity. Investment intensity is strongly associated with subsequent complexity in more competitive industries, but this relationship is substantially weaker in more concentrated markets. Greater complexity is associated with hiring more lower-paid workers, but not with higher subsequent firm profitability or market valuation.
 
 ### Work in Progress
